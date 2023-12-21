@@ -1,4 +1,4 @@
-Featured Functions | 特色共嗯
+Featured Functions | 特色功能
 
 ## Simple and easy to use desktop application for ChatGPT & AI
 ** Celebrating the release of the first public official version v2.0.0!** 🎉🎉🎉🎊🎊🎊
